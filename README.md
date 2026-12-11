@@ -9,7 +9,7 @@ API REST local para aulas de testes de performance com K6 e JMeter. A aplicaçã
 Na pasta do projeto, execute:
 
 ```bash
-npm install
+npm ci
 npm start
 ```
 
@@ -142,7 +142,7 @@ O objetivo é avaliar o comportamento da API sob diferentes modelos de carga, ap
 ## Pré-requisitos
 
 - Node.js e npm instalados.
-- Grafana K6 instalado.
+- Grafana K6 instalado. Consulte o [guia oficial de instalação](https://grafana.com/docs/k6/latest/set-up/install-k6/).
 - API em execução em `http://localhost:3000`.
 
 Para iniciar a API, abra um terminal PowerShell na pasta do projeto e execute:
