@@ -159,7 +159,7 @@ Abra um segundo terminal PowerShell na mesma pasta para executar os testes K6.
 
 | Arquivo ou pasta | Responsabilidade |
 |---|---|
-| `config.js` | Centraliza a URL da API, as credenciais de demonstração e os thresholds utilizados pelo cenário integrado. |
+| `config.js` | Centraliza a URL da API (`BASE_URL`) e os thresholds utilizados pelos testes. |
 | `main.js` | Reúne os cenários de carga fechada e aberta em uma execução integrada. |
 | `closed-load.js` | Executa o teste de carga fechada, baseado em usuários virtuais. |
 | `open-load.js` | Executa o teste de carga aberta, baseado em taxa de chegada. |
