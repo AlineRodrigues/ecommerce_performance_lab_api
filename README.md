@@ -180,7 +180,7 @@ Abra um segundo terminal PowerShell na mesma pasta para executar os testes K6.
 | Thresholds | Limites de falhas e duração das requisições configurados nos cenários de carga. |
 | Dados dinâmicos | `lib/users.js` gera e-mails únicos para os cadastros realizados durante a preparação dos testes. |
 | Reutilização de dados | O token JWT obtido no login é reutilizado nas requisições autenticadas. |
-| Variáveis de ambiente | `config.js` utiliza `BASE_URL`, `ADMIN_EMAIL` e `ADMIN_PASSWORD`. A variável `TARGET_ENDPOINT` permite selecionar o endpoint no teste de carga aberta. |
+| Variáveis de ambiente | `config.js` utiliza `BASE_URL` para definir o endereço da API. A variável `TARGET_ENDPOINT`, utilizada em `scenarios/open.js`, permite selecionar o endpoint do teste de carga aberta. |
 | SharedArray | `lib/data.js` utiliza `SharedArray` para carregar os dados externos de `data/catalog.csv`. |
 | setup() | `closed-load.js` utiliza a função `setup()` para preparar os usuários antes da execução do cenário. |
 | Métricas customizadas | `lib/metrics.js` define métricas de tempo de resposta, falhas e pedidos concluídos. |
