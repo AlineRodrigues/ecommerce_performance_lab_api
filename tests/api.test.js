@@ -1,3 +1,7 @@
+jest.mock('../src/utils/performance', () => ({
+  applyProfile: jest.fn().mockResolvedValue(undefined)
+}));
+
 const request=require('supertest');
 const {app,seed,db}=require('../src/app');
 let token;
